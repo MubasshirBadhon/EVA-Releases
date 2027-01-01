@@ -1,0 +1,11 @@
+{
+    "version":  "0.2.0",
+    "notes":  "EVA 0.2.0 P11 Doing Layer: action-first loop, OpenWA WhatsApp, free-quota manager, Bangla + wake-word voice, chat history, UI fixes",
+    "pub_date":  "2027-01-01T12:41:08.8375850Z",
+    "platforms":  {
+                      "win64-x86_64":  {
+                                           "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSU3kydVRZY0trcTVwSXRKMGpBMHlzYVBIckhtQVRGYW1hN2FSbXdQeThyUGJIS1U0eFI5bjBpd1VnS243UXU4WVAvRWlFZW1SeHBWSFhNYjJWNmxmRWVsZU4zMjRRY2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzkyMDY4CWZpbGU6RVZBXzAuMi4wX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMApaY25nRittZUVnUFA3NHdhZUZPS3NSQmJZUTMzdGhGamNTdHdIcVY0WTlVL0pYWnhoOS9Wa1RqT3lvem9DM3JPeG5nYkFzNVR3SUIvdVplTFQvbzZCUT09Cg==",
+                                           "url":  "https://github.com/MubasshirBadhon/EVA-Releases/releases/download/v0.2.0/EVA_0.2.0_x64-setup.exe"
+                                       }
+                  }
+}
